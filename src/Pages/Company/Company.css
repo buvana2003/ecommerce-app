@@ -1,0 +1,22 @@
+.company-hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f5f5f5;
+}
+
+.company-section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.company-stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  padding: 40px;
+}
+
+.company-stats div {
+  text-align: center;
+}

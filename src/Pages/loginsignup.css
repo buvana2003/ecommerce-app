@@ -1,0 +1,99 @@
+/* Full Page */
+.container {
+    width: 100%;
+    height: 100vh;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Form Box */
+.form-box {
+    width: 400px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Heading */
+.form-box h2 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+/* Form */
+.form-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Input Fields */
+.form-box input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.form-box input:focus {
+    border-color: #ff4141;
+    box-shadow: 0 0 5px rgba(255, 65, 65, 0.3);
+}
+
+/* Button */
+.form-box button {
+    width: 100%;
+    padding: 14px;
+    background: #ff4141;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-box button:hover {
+    background: #e63939;
+}
+
+/* Toggle Text */
+.toggle {
+    text-align: center;
+    margin-top: 20px;
+    color: #555;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.toggle span {
+    color: #ff4141;
+    font-weight: 600;
+}
+
+.toggle:hover {
+    color: #ff4141;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .form-box {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .form-box h2 {
+        font-size: 26px;
+    }
+}

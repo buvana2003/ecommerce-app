@@ -1,0 +1,136 @@
+.productdisplay {
+  display: flex;
+  gap: 4rem;
+  padding: 2rem 80px;
+}
+
+.productdisplay-left {
+  display: flex;
+  gap: 16px;
+}
+
+.productdisplay-img-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.productdisplay-img-list img {
+  width: 70px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+}
+
+.productdisplay-main-img {
+  width: 380px;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.productdisplay-right {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 500px;
+}
+
+.productdisplay-right h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+}
+
+.productdisplay-right-stars {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.productdisplay-right-stars img {
+  width: 16px;
+}
+
+.productdisplay-right-stars p {
+  font-size: 13px;
+  color: #888;
+}
+
+.productdisplay-right-prices {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.productdisplay-right-price-old {
+  font-size: 18px;
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.productdisplay-right-price-new {
+  font-size: 22px;
+  font-weight: 600;
+  color: #534AB7;
+}
+
+.productdisplay-right-description {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.productdisplay-right-size h1 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.productdisplay-right-sizes {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.productdisplay-right-sizes div {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.productdisplay-right-sizes div:hover {
+  background: #534AB7;
+  color: white;
+  border-color: #534AB7;
+}
+
+.productdisplay-right button {
+  width: 200px;
+  padding: 12px;
+  background: #534AB7;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.productdisplay-right button:hover {
+  background: #3C3489;
+}
+
+.productdisplay-right-category {
+  font-size: 13px;
+  color: #555;
+}
+
+.productdisplay-right-category span {
+  font-weight: 600;
+  color: #333;
+}
